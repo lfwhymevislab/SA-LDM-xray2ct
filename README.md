@@ -2,7 +2,7 @@
 
 <h3>Demo of Generated Images</h3>
 <video controls loop muted playsinline style="max-width:100%;height:auto;">
-  <source src="assets/videos/vis_ctpelivc.mp4" type="video/mp4">
+  <source src="assets\videos\vis_ctpelivc.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
