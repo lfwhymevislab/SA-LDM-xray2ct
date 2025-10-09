@@ -8,9 +8,11 @@
   Your browser does not support the video tag.
 </video>
 
+## 🎞️ Demo GIF
+<img src="assets/gifs/demo.gif" width="720" alt="Demo animation">
+
 ## 🗺️ Open-Sourcing Plan
 - [ ] Phase 1: Inference pipeline (biplanar X-rays → reconstructed CT) with a minimal runnable example
 - [ ] Phase 2: Data preprocessing utilities and imaging-geometry configs (YAML)
 - [ ] Phase 3: Training code, experiment configs, and reproducibility scripts
 - [ ] Phase 4: Pretrained checkpoints (as Release assets) and evaluation metrics (PSNR/SSIM/LPIPS/FID)
-- [ ] Phase 5: Documentation (usage guides) and CI smoke tests
