@@ -1,18 +1,5 @@
 # SA-LDM: Spatial Attribute–aware Latent Diffusion for 3D CT from Biplanar X-rays
 
-<h3>Demo of Generated Images</h3>
-<video
-  src="assets/videos/vis_ctpeliv1k.mp4?raw=1"
-  controls
-  loop
-  muted
-  playsinline
-  style="max-width:100%;height:auto;">
-  Your browser does not support the video tag.
-</video>
+<h3>🎥 Demo of Generated Results</h3>
 
-## 🗺️ Open-Sourcing Plan
-- [ ] Phase 1: Inference pipeline (biplanar X-rays → reconstructed CT) with a minimal runnable example
-- [ ] Phase 2: Data preprocessing utilities and imaging-geometry configs (YAML)
-- [ ] Phase 3: Training code, experiment configs, and reproducibility scripts
-- [ ] Phase 4: Pretrained checkpoints (as Release assets) and evaluation metrics (PSNR/SSIM/LPIPS/FID)
+![Demo of Generated CT](./demo.gif)
