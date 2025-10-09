@@ -1,21 +1,12 @@
 # SA-LDM: Spatial Attribute–aware Latent Diffusion for 3D CT from Biplanar X-rays
 
 ## 🎬 Demo of Generated Images
-<!-- Note: GitHub may strip some attributes, but we include them to discourage downloading. -->
-<video
-  src="assets/videos/demo.mp4"
-  controls
-  playsinline
-  muted
-  loop
-  disablepictureinpicture
-  controlsList="nodownload noplaybackrate"
-  style="max-width:100%;height:auto;"
->
+<h3>Demo of Generated Images</h3>
+<video controls loop muted playsinline
+       style="max-width:100%;height:auto;">
+  <source src="assets/videos/demo.mp4?raw=1" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-
----
 
 ## 🗺️ Open-Sourcing Plan
 - [ ] Phase 1: Inference pipeline (biplanar X-rays → reconstructed CT) with a minimal runnable example
