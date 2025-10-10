@@ -24,12 +24,6 @@ By explicitly incorporating **structured geometric priors** into the latent diff
 </tr>
 </table>
 
-## 📦 Supplementary Materials
-
-For more detailed visualizations and supplementary experiments, please download our high-resolution `.mp4` materials below:
-
-🔗 [**Download Supplementary Material (demo.mp4)**](https://github.com/lfwhymevislab/SA-LDM-xray2ct/tree/main/assets/videos/demo.mp4)
-
 ## 🗺️ Open-Sourcing Plan
 
 We will progressively open-source different components of **SA-LDM**.  
