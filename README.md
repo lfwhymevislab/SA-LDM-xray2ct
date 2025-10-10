@@ -2,4 +2,4 @@
 
 <h3>🎥 Demo of Generated Results</h3>
 
-![Demo of Generated CT](./demo.gif)
+![Demo of Generated CT](assets/gifs/compress_ct_rec_lidc.gif)
