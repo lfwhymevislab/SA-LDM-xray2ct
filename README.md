@@ -33,10 +33,10 @@ Each phase will be released sequentially once the corresponding materials are fi
   Publish representative 3D CT reconstruction demos and the supplementary materials accompanying our paper.  
   These include high-resolution `.mp4` visualizations of reconstruction and segmentation results.
 
-- [ ] **Phase 2: Data Preprocessing & Geometry Configurations**  
+- [x] **Phase 2: Data Preprocessing & Geometry Configurations**  
   Release data preprocessing pipelines, YAML-based imaging geometry configurations, and data conversion scripts.
 
-- [ ] **Phase 3: Full Training Framework**  
+- [x] **Phase 3: Full Training Framework**  
   Provide the complete training code, experiment configurations, and reproducibility scripts for SA-LDM.
 
 ---

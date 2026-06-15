@@ -1,0 +1,44 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# ML experiment outputs and model artifacts
+checkpoints/
+outputs/
+results/
+runs/
+wandb/
+lightning_logs/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Local data folders
+datasets/
+data/raw/
+data/processed/
