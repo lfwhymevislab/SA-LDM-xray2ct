@@ -29,7 +29,7 @@ By explicitly incorporating **structured geometric priors** into the latent diff
 We will progressively open-source different components of **SA-LDM**.  
 Each phase will be released sequentially once the corresponding materials are finalized.
 
-- [✅] **Phase 1: Reconstruction Demos & Supplementary Materials**  
+- [x] **Phase 1: Reconstruction Demos & Supplementary Materials**  
   Publish representative 3D CT reconstruction demos and the supplementary materials accompanying our paper.  
   These include high-resolution `.mp4` visualizations of reconstruction and segmentation results.
 
